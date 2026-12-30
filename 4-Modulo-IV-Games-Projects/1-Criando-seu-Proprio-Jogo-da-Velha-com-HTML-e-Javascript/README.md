@@ -5,7 +5,7 @@
 - **Nível:** Intermediário
 - **Carga horária:** 4 h na trilha (5 h no laboratório)
 - **Skills:** HTML, CSS, JavaScript, Git
-- **Status na plataforma:** Em andamento (0/1)
+- **Status na plataforma:** Concluído (1/1)
 
 Implementação do clássico Jogo da Velha utilizando HTML, CSS e JavaScript.
 
