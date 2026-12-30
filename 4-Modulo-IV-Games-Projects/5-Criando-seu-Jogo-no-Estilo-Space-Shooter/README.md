@@ -11,7 +11,7 @@ Desenvolvimento de um jogo *Space Shooter* com HTML, CSS e JavaScript puro (posi
 
 ## Repositório do projeto
 
-- *(A criar em [HenriqueFreire/criando-seu-jogo-no-estilo-space-shooter](https://github.com/HenriqueFreire/criando-seu-jogo-no-estilo-space-shooter))*
+- [HenriqueFreire/criando-seu-jogo-no-estilo-space-shooter](https://github.com/HenriqueFreire/criando-seu-jogo-no-estilo-space-shooter) (contém `versao-canvas/` e `versao-dom-assets/`)
 
 ## Referência base
 
