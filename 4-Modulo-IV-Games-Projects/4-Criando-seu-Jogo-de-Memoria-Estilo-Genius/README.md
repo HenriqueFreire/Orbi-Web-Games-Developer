@@ -11,7 +11,7 @@ Recriação do jogo de memória Genius (Genesis) usando CSS Grid, manipulação 
 
 ## Repositório do projeto
 
-- *(A criar em [HenriqueFreire/criando-seu-jogo-de-memoria-estilo-genius](https://github.com/HenriqueFreire/criando-seu-jogo-de-memoria-estilo-genius))*
+- [HenriqueFreire/criando-seu-jogo-de-memoria-estilo-genius](https://github.com/HenriqueFreire/criando-seu-jogo-de-memoria-estilo-genius)
 
 ## Referência base
 
