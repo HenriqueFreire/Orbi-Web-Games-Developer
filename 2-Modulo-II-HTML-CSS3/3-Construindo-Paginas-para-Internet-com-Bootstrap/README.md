@@ -14,3 +14,6 @@
 4. [Trabalhando com imagens dentro de containers](./4-Imagens-em-Containers/README.md) — 1 vídeo (`06:17`)
 5. [Crie lista de navegação com imagens em seu projeto](./5-Lista-de-Navegacao-com-Imagens/README.md) — 1 vídeo (`05:57`)
 6. [Crie lista de navegação dentro de containers utilizando imagens](./6-Navegacao-em-Containers-com-Imagens/README.md) — 1 vídeo (`11:40`) + quiz
+
+## Exemplo Prático
+- [Abrir exemplo HTML/CSS + Bootstrap](./exemplo-pratico/index.html) (`index.html` + `css/style.css`)
