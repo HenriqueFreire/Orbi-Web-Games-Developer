@@ -5,7 +5,7 @@
 - **Nível:** Intermediário
 - **Carga horária:** 5 h
 - **Skills:** HTML, CSS, JavaScript, Git
-- **Status na plataforma:** Em andamento (0/1)
+- **Status na plataforma:** Concluído (1/1)
 
 Desenvolvimento de um jogo *Space Shooter* com HTML, CSS e JavaScript puro (posicionamento, manipulação do DOM, *event listeners* e arrays).
 
