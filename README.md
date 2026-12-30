@@ -35,7 +35,7 @@ Perfil no GitHub: [github.com/HenriqueFreire](https://github.com/HenriqueFreire)
 - [x] [Construindo o seu Primeiro Jogo de Naves](./4-Modulo-IV-Games-Projects/2-Construindo-o-seu-Primeiro-Jogo-de-Naves/) — projeto (4 h)
 - [x] [Desafios Intermediários JavaScript - Órbi Web Game](./4-Modulo-IV-Games-Projects/3-Desafios-Intermediarios-JavaScript-Orbi-Web-Game/) — desafio de código **5/5** (1 h)
 - [x] [Criando seu Jogo de Memória Estilo Genius](./4-Modulo-IV-Games-Projects/4-Criando-seu-Jogo-de-Memoria-Estilo-Genius/) — projeto (1 h)
-- [ ] [Criando seu Jogo no Estilo Space Shooter](./4-Modulo-IV-Games-Projects/5-Criando-seu-Jogo-no-Estilo-Space-Shooter/) — projeto (5 h · indisponível na plataforma no momento)
+- [ ] [Criando seu Jogo no Estilo Space Shooter](./4-Modulo-IV-Games-Projects/5-Criando-seu-Jogo-no-Estilo-Space-Shooter/) — projeto (5 h)
 - [ ] [Recriando o Famoso Jogo do Dinossauro sem Internet](./4-Modulo-IV-Games-Projects/6-Recriando-o-Famoso-Jogo-do-Dinossauro-sem-Internet/) — projeto (1 h)
 
 ## Mentorias extras da trilha (sem gravação disponível na API)
