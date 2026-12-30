@@ -6,9 +6,16 @@
 - **Carga horária:** 4 h na trilha (5 h no laboratório)
 - **Skills:** HTML, CSS, JavaScript, Git
 - **Status na plataforma:** Em andamento (0/1)
-- **Repositório de referência:** [ruschoni02/jogo-da-velha](https://github.com/ruschoni02/jogo-da-velha)
 
 Implementação do clássico Jogo da Velha utilizando HTML, CSS e JavaScript.
+
+## Repositório do projeto
+
+- [HenriqueFreire/criando-seu-proprio-jogo-da-velha-com-html-e-javascript](https://github.com/HenriqueFreire/criando-seu-proprio-jogo-da-velha-com-html-e-javascript)
+
+## Referência base
+
+- [ruschoni02/jogo-da-velha](https://github.com/ruschoni02/jogo-da-velha)
 
 ## Aulas do projeto
 
@@ -22,13 +29,3 @@ Implementação do clássico Jogo da Velha utilizando HTML, CSS e JavaScript.
 8. Parte 7 (09:59) — bloqueio após vitória e empate
 9. Parte 8 (11:35) — reinício da partida
 10. Objetivo do Projeto ([repositório de referência](https://github.com/ruschoni02/jogo-da-velha))
-
-## Como executar
-
-Abra o arquivo `index.html` diretamente no navegador (não há dependências externas).
-
-## Arquivos implementados
-
-- `index.html`: tabuleiro 3×3 acessível (`button` com `aria-label`), indicadores de jogador/vencedor e botão **Reiniciar**.
-- `estilo.css`: layout centralizado, tabuleiro responsivo e destaque visual (`.vencedor`) para a sequência ganhadora.
-- `velha.js`: alternância `X`/`O`, validação das 8 combinações de vitória, detecção de empate (*deu velha*) e reinício da partida.
