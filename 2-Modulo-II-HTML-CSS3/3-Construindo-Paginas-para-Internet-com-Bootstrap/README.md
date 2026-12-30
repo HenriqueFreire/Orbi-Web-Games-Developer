@@ -4,7 +4,7 @@
 - **Nível:** Básico
 - **Carga horária:** 4 h (`240 XP` · 6 aulas · 6 vídeos · 1 quiz)
 - **Skills:** Bootstrap, CSS, HTML
-- **Status na plataforma:** Em andamento (0/6)
+- **Status na plataforma:** Concluído (6/6)
 
 ## Estrutura das Aulas
 

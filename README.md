@@ -1,6 +1,6 @@
 # Órbi Web Games Developer (DIO)
 
-Bootcamp **Órbi Web Games Developer** da [DIO](https://web.dio.me/track/orbi-web-game-developer) — **63 h** · Nível **Intermediário** · **18/24 concluídas na plataforma**.
+Bootcamp **Órbi Web Games Developer** da [DIO](https://web.dio.me/track/orbi-web-game-developer) — **63 h** · Nível **Intermediário** · **19/24 concluídas na plataforma**.
 
 Perfil no GitHub: [github.com/HenriqueFreire](https://github.com/HenriqueFreire)
 
@@ -15,10 +15,10 @@ Perfil no GitHub: [github.com/HenriqueFreire](https://github.com/HenriqueFreire)
 - [x] [Projetos ágeis com SCRUM](./1-Modulo-I-Conteudo-de-Abertura/6-Projetos-Ageis-com-SCRUM/) — curso (2 h)
 - [x] [Criando seu Primeiro Repositório no GitHub Para Compartilhar Seu Progresso](./1-Modulo-I-Conteudo-de-Abertura/7-Criando-seu-Primeiro-Repositorio-no-GitHub/) — projeto (2 h)
 
-### 2. Módulo II - HTML/CSS3 (2/3)
+### 2. Módulo II - HTML/CSS3 (3/3 — concluído)
 - [x] [Primeiros passos para desenvolvimento web](./2-Modulo-II-HTML-CSS3/1-Primeiros-Passos-para-Desenvolvimento-Web/) — curso (6 h)
 - [x] [Introdução a Criação de Websites com HTML5 e CSS3](./2-Modulo-II-HTML-CSS3/2-Introducao-a-Criacao-de-Websites-com-HTML5-e-CSS3/) — curso (6 h)
-- [ ] [Construindo páginas para internet com Bootstrap](./2-Modulo-II-HTML-CSS3/3-Construindo-Paginas-para-Internet-com-Bootstrap/) — curso (4 h)
+- [x] [Construindo páginas para internet com Bootstrap](./2-Modulo-II-HTML-CSS3/3-Construindo-Paginas-para-Internet-com-Bootstrap/) — curso (4 h)
 
 ### 3. Módulo III - Javascript (8/8 — concluído · certificado `KE8285CA`)
 - [x] [Mapas e Conjuntos com JavaScript](./3-Modulo-III-Javascript/1-Mapas-e-Conjuntos-com-JavaScript/) — curso (1 h)
