@@ -11,7 +11,7 @@ Desenvolvimento de um jogo de naves 2D (*Resgate*) com HTML5, CSS3 e JavaScript:
 
 ## Repositório do projeto
 
-- *(A criar em [HenriqueFreire/construindo-o-seu-primeiro-jogo-de-naves](https://github.com/HenriqueFreire/construindo-o-seu-primeiro-jogo-de-naves))*
+- [HenriqueFreire/construindo-o-seu-primeiro-jogo-de-naves](https://github.com/HenriqueFreire/construindo-o-seu-primeiro-jogo-de-naves)
 
 ## Aulas do projeto
 
