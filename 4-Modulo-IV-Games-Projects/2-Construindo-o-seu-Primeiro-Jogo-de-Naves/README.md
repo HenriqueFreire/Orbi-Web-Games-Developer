@@ -5,7 +5,7 @@
 - **Nível:** Intermediário
 - **Carga horária:** 4 h
 - **Skills:** HTML, CSS, JavaScript, Git
-- **Status na plataforma:** Em andamento (0/1)
+- **Status na plataforma:** Concluído (1/1)
 
 Desenvolvimento de um jogo de naves 2D (*Resgate*) com HTML5, CSS3 e JavaScript: movimentação, colisões, pontuação, energia, inimigos, amigo para resgatar e áudio.
 

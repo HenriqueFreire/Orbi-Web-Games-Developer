@@ -1,6 +1,6 @@
 # Órbi Web Games Developer (DIO)
 
-Bootcamp **Órbi Web Games Developer** da [DIO](https://web.dio.me/track/orbi-web-game-developer) — **63 h** · Nível **Intermediário** · **19/24 concluídas na plataforma**.
+Bootcamp **Órbi Web Games Developer** da [DIO](https://web.dio.me/track/orbi-web-game-developer) — **63 h** · Nível **Intermediário** · **20/24 concluídas na plataforma**.
 
 Perfil no GitHub: [github.com/HenriqueFreire](https://github.com/HenriqueFreire)
 
@@ -30,9 +30,9 @@ Perfil no GitHub: [github.com/HenriqueFreire](https://github.com/HenriqueFreire)
 - [x] [Resolvendo Desafios de Código em Javascript](./3-Modulo-III-Javascript/7-Resolvendo-Desafios-de-Codigo-em-Javascript/) — curso (1 h)
 - [x] [Desafios Iniciais JavaScript - Órbi Web Game](./3-Modulo-III-Javascript/8-Desafios-Iniciais-JavaScript-Orbi-Web-Game/) — desafio de código **4/4** (1 h)
 
-### 4. Módulo IV - Games Projects (1/6)
+### 4. Módulo IV - Games Projects (2/6)
 - [ ] [Criando seu Próprio Jogo da Velha com HTML e Javascript](./4-Modulo-IV-Games-Projects/1-Criando-seu-Proprio-Jogo-da-Velha-com-HTML-e-Javascript/) — projeto (4 h)
-- [ ] [Construindo o seu Primeiro Jogo de Naves](./4-Modulo-IV-Games-Projects/2-Construindo-o-seu-Primeiro-Jogo-de-Naves/) — projeto (4 h)
+- [x] [Construindo o seu Primeiro Jogo de Naves](./4-Modulo-IV-Games-Projects/2-Construindo-o-seu-Primeiro-Jogo-de-Naves/) — projeto (4 h)
 - [x] [Desafios Intermediários JavaScript - Órbi Web Game](./4-Modulo-IV-Games-Projects/3-Desafios-Intermediarios-JavaScript-Orbi-Web-Game/) — desafio de código **5/5** (1 h)
 - [ ] [Criando seu Jogo de Memória Estilo Genius](./4-Modulo-IV-Games-Projects/4-Criando-seu-Jogo-de-Memoria-Estilo-Genius/) — projeto (1 h)
 - [ ] [Criando seu Jogo no Estilo Space Shooter](./4-Modulo-IV-Games-Projects/5-Criando-seu-Jogo-no-Estilo-Space-Shooter/) — projeto (5 h · indisponível na plataforma no momento)
