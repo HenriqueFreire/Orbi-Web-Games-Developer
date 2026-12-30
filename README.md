@@ -45,3 +45,12 @@ Perfil no GitHub: [github.com/HenriqueFreire](https://github.com/HenriqueFreire)
 - Mentoria 4: Mulheres na tecnologia, quais os desafios? (2 h)
 - Mentoria 5: Por onde começar a carreira em tecnologia? (2 h)
 - Mentoria 6: O protagonismo feminino na tecnologia: Como aprender a hackear o sistema? (2 h)
+
+## Executando os exemplos `.js` com Docker
+
+```bash
+docker build -t orbi-web-games .
+docker run --rm orbi-web-games node 3-Modulo-III-Javascript/1-Mapas-e-Conjuntos-com-JavaScript/1-Map/exemplo-map.js
+docker run --rm orbi-web-games node 3-Modulo-III-Javascript/1-Mapas-e-Conjuntos-com-JavaScript/2-Set/exemplo-set.js
+docker run --rm orbi-web-games node 3-Modulo-III-Javascript/1-Mapas-e-Conjuntos-com-JavaScript/2-Set/script.js
+```
