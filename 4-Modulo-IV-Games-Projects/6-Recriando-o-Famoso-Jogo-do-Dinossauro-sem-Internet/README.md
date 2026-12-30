@@ -5,7 +5,7 @@
 - **Nível:** Intermediário
 - **Carga horária:** 1 h
 - **Skills:** HTML, CSS, JavaScript, Git
-- **Status na plataforma:** Em andamento (0/1)
+- **Status na plataforma:** Concluído (1/1)
 
 Recriação do jogo do dinossauro do Chrome (*T-Rex Runner*) utilizando HTML, CSS e JavaScript puro (eventos de teclado, animações CSS, colisões e geração de obstáculos).
 
