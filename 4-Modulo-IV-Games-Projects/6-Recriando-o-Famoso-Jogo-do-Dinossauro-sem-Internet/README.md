@@ -11,7 +11,7 @@ Recriação do jogo do dinossauro do Chrome (*T-Rex Runner*) utilizando HTML, CS
 
 ## Repositório do projeto
 
-- *(A criar em [HenriqueFreire/recriando-o-famoso-jogo-do-dinossauro-sem-internet](https://github.com/HenriqueFreire/recriando-o-famoso-jogo-do-dinossauro-sem-internet))*
+- [HenriqueFreire/recriando-o-famoso-jogo-do-dinossauro-sem-internet](https://github.com/HenriqueFreire/recriando-o-famoso-jogo-do-dinossauro-sem-internet) (contém `versao-canvas/` e `versao-dom-assets/`)
 
 ## Referência base
 
